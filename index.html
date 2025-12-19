@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>AskJobs.ai - AI That Truly Understands People, Not Just Resumes</title>
+    <meta name="description" content="AskJobs.ai uses advanced AI to match candidates with opportunities based on skills, potential, and career aspirations. Find your perfect job or hire top talent faster than ever." />
+    <meta name="author" content="AskJobs.ai" />
+    <meta name="keywords" content="AI job matching, resume optimization, career platform, job search, recruiting software, talent acquisition, ATS optimization, interview prep, salary insights" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'><stop offset='0%25' style='stop-color:%23C02C2A'/><stop offset='100%25' style='stop-color:%23730F11'/></linearGradient></defs><rect width='100' height='100' rx='20' fill='url(%23g)'/><text x='50' y='65' font-size='50' font-family='system-ui' font-weight='bold' fill='white' text-anchor='middle'>A</text></svg>"
+    />
+
+    <meta property="og:title" content="AskJobs.ai - AI-Powered Job Portal for Seekers and Recruiters" />
+    <meta
+      property="og:description"
+      content="AI that truly understands people, not just resumes. Find your dream job or hire top talent with intelligent matching."
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:image"
+      content="https://hercules.app/og/app/%VITE_HERCULES_WEBSITE_ID%.png"
+    />
+    <meta property="og:image:type" content="image/png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://hercules.app/og/app/%VITE_HERCULES_WEBSITE_ID%.png"
+    />
+    <meta name="twitter:site" content="@UseHercules" />
+
+    <!-- Detect dark mode preference and set the class before next-themes loads. This avoids a flash of unstyled content (FOUC) when the page loads. -->
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("theme");
+          // if (theme === "system" || !theme) {
+          //   var prefersDark = window.matchMedia(
+          //     "(prefers-color-scheme: dark)",
+          //   ).matches;
+          //   theme = prefersDark ? "dark" : "light";
+          // }
+          theme = "light";
+          document.documentElement.classList.add(theme);
+        } catch (e) {}
+      })();
+    </script>
+    <link href="/src/index.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
